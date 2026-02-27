@@ -1,10 +1,10 @@
-package EmploymenManagement;
+package Employee;
 
 public class Employee {
     String name ;
     int id ;
-    double baseSalary;
-    Employee(String name , int id , double baseSalary){
+    protected double baseSalary;
+    protected Employee(String name, int id, double baseSalary){
         this.name=name;
         this.id=id;
         this.baseSalary=baseSalary;
