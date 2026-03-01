@@ -5,7 +5,7 @@ import Employee.Employee;
 public class manager extends Employee {
 
 
-    protected manager(String name, int id, double baseSalary) {
+    public manager(String name, int id, double baseSalary) {
         super(name, id, baseSalary);
     }
 
